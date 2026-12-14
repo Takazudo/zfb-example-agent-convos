@@ -1,5 +1,13 @@
 # Verification — integrated implementation
 
+## ZFB 9.0.3 upgrade verification
+
+Both apps pin the SDK/runtime to exact 9.0.3. On macOS arm64, the frozen
+install and full `pnpm b4push` gate passed, including 80 offline tests,
+both real ZFB checks/builds and actual local Chrome for synthetic showcase
+and local HTTP/SQLite. The public build sent no API, model or external
+requests. No production resource or provider was invoked.
+
 ## zfb 4.7.0 upgrade verification
 
 Date: 2026-10-22. Base main: `b738f58`. Local environment: Linux x64, Node 22.22.0, pnpm 10.12.1. Both apps pin SDK/runtime to exact published **4.7.0** (4.6.0 → 4.7.0: Rolldown becomes the default page/island bundler and the JS engine moves to the direct V8 host; commands, config and the island contract are unchanged).
