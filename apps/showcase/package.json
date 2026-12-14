@@ -1,11 +1,18 @@
 {
-  "name": "@takazudo/agent-convos-showcase", "version": "0.0.0", "private": true, "type": "module",
+  "name": "@takazudo/agent-convos-showcase",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
   "scripts": {
     "stage": "node ../../scripts/stage-showcase.mjs",
     "dev": "pnpm stage && zfb dev",
     "build": "pnpm stage && zfb build",
     "check": "pnpm stage && zfb check"
   },
-  "dependencies": { "@takazudo/zfb-runtime": "4.7.0" },
-  "devDependencies": { "@takazudo/zfb": "4.7.0" }
+  "dependencies": {
+    "@takazudo/zfb-runtime": "9.0.3"
+  },
+  "devDependencies": {
+    "@takazudo/zfb": "9.0.3"
+  }
 }

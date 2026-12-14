@@ -19,7 +19,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4, inspected 2026-09-30
         with:
-          node-version: '22.16.0'
+          node-version: '24'
       - run: corepack enable && corepack prepare pnpm@10.12.1 --activate
       - run: pnpm install --frozen-lockfile
       - run: python3 -m pip install -r requirements-dev.txt
