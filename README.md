@@ -4,7 +4,7 @@ A zfb 9.0.3 recipe for conversation history, queued agent runs, versioned skills
 
 ## Run locally
 
-Use Node 22.16+ and pnpm 10.12.1:
+Use Node 26.15.0 and pnpm 12.29.0:
 
 ```sh
 pnpm install --frozen-lockfile

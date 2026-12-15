@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "stage": "node ../../scripts/stage-local.mjs",
-    "check": "pnpm stage && zfb check",
-    "build": "pnpm stage && zfb build"
+    "check": "pnpm run stage && zfb check",
+    "build": "pnpm run stage && zfb build"
   },
   "dependencies": {
     "@takazudo/zfb-runtime": "9.0.3"
