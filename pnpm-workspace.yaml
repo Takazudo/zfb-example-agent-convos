@@ -1,3 +1,9 @@
 packages:
   - apps/showcase
   - apps/local
+
+# Owner-approved: every package published under the takazudo npm account.
+# pnpm 12 pattern syntax: https://pnpm.io/settings#minimumreleaseageexclude
+# The default minimumReleaseAge (1440 minutes) is left unchanged.
+minimumReleaseAgeExclude:
+  - '@takazudo/*'

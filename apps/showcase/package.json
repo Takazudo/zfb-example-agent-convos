@@ -5,9 +5,9 @@
   "type": "module",
   "scripts": {
     "stage": "node ../../scripts/stage-showcase.mjs",
-    "dev": "pnpm stage && zfb dev",
-    "build": "pnpm stage && zfb build",
-    "check": "pnpm stage && zfb check"
+    "dev": "pnpm run stage && zfb dev",
+    "build": "pnpm run stage && zfb build",
+    "check": "pnpm run stage && zfb check"
   },
   "dependencies": {
     "@takazudo/zfb-runtime": "9.0.3"
