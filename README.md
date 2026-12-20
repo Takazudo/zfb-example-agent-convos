@@ -1,12 +1,13 @@
 # Agent conversations
 
-A zfb 9.0.3 recipe for conversation history, queued agent runs, versioned skills, and reviewed host changes. Both the public showcase and the persistent local app render with **real zudo-react**. The provider and CMS are synthetic: no API key, model call, cloud account, or deployment is needed.
+A zfb 10.0.1 recipe for conversation history, queued agent runs, versioned skills, and reviewed host changes. Both the public showcase and the persistent local app render with **real zudo-react**. The provider and CMS are synthetic: no API key, model call, cloud account, or deployment is needed.
 
 ## Run locally
 
-Use Node 26.15.0 and pnpm 12.29.0:
+Use [mise](https://mise.jdx.dev/) with the versions pinned in `mise.toml`: Node.js 26.13.1 and pnpm 12.26.0.
 
 ```sh
+mise install
 pnpm install --frozen-lockfile
 pnpm dev:local
 ```

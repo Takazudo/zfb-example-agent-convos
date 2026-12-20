@@ -17,11 +17,8 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, inspected 2026-09-30
         with:
           persist-credentials: false
-      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4, inspected 2026-09-30
-        with:
-          node-version: '26.15.0'
-      # Node 26 no longer ships Corepack (removed in 25.0.0). npm is the bundled installer.
-      - run: npm install -g pnpm@12.29.0
+      - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
+      - run: node -v && pnpm -v
       - run: pnpm install --frozen-lockfile
       - run: python3 -m pip install -r requirements-dev.txt
       - run: python3 -m playwright install --with-deps chromium

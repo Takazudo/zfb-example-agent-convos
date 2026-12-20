@@ -10,9 +10,9 @@
     "check": "pnpm run stage && zfb check"
   },
   "dependencies": {
-    "@takazudo/zfb-runtime": "9.0.3"
+    "@takazudo/zfb-runtime": "10.0.1"
   },
   "devDependencies": {
-    "@takazudo/zfb": "9.0.3"
+    "@takazudo/zfb": "10.0.1"
   }
 }
