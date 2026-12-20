@@ -15,7 +15,7 @@ Native mock workbench                         Local SQLite workbench
                                                     persistent synthetic host receipts
 
 Public zfb showcase
-  zfb 9.0.3 static shell + zudo-react island
+  zfb 10.0.1 static shell + zudo-react island
     same controller/client/service, memory-only import graph
     installed SDK/build/direct-browser hydration verified
 ```
