@@ -1,5 +1,9 @@
 # Verification — integrated implementation
 
+## ZFB 10.1.0 upgrade verification
+
+Date: 2026-12-23. Both apps pin the SDK/runtime to exact **10.1.0**; `scripts/verify-zfb.mjs` and the docs now name 10.1.0. Toolchain unchanged (Node.js 26.13.1, pnpm 12.26.0). Local Linux x64: `node scripts/verify-zfb.mjs`, `pnpm typecheck` and `pnpm test` exited 0. The full `pnpm b4push` gate (real zfb builds and browser groups) runs in CI on the upgrade PR; its result is recorded there.
+
 ## ZFB 10.0.1 upgrade verification
 
 Date: 2026-12-20. Both apps pin the SDK/runtime to exact **10.0.1**. Toolchain: Node.js 26.13.1 and pnpm 12.26.0 via `mise.toml`. TypeScript stays on 5.9.3 because 6.0+ deprecates and 7.0+ removes `module: AMD` and `outFile`, which the diagnostic native workbench still uses. Python Playwright is 1.66.1. The public showcase and local HTTP/SQLite UI already use bundled zudo-react with authored CSS and `wind: false`; they do not use Tailwind, Preact, or Vite, so no frontend rewrite and no Vite+ migration were required. `@takazudo/zfb-adapter-cloudflare` is unused because this recipe has no Cloudflare adapter.
