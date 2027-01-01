@@ -7,3 +7,6 @@ packages:
 # The default minimumReleaseAge (1440 minutes) is left unchanged.
 minimumReleaseAgeExclude:
   - '@takazudo/*'
+
+trustPolicyExclude:
+  - '@takazudo/*'
